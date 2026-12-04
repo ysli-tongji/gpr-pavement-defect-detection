@@ -1,0 +1,16 @@
+{
+  "epochs": 150,
+  "effective_batch_size": 16,
+  "initialization": "coco_pretrained",
+  "augmentation": {
+    "horizontal_flip": true
+  },
+  "resize": false,
+  "padding": "dynamic",
+  "checkpoint_metric": "mAP50_95",
+  "representations": {
+    "gray": 3,
+    "amplitude": 4
+  },
+  "backbone": "resnet50_fpn"
+}
